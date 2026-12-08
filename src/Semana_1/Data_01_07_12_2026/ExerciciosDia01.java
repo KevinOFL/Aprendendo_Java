@@ -1,7 +1,7 @@
 package Semana_1.Data_01_07_12_2026;
 
 public class ExerciciosDia01 {
-    public static void main(String[] args) {
+    static void main() {
         // Exercicio 1 - Perfil
         String nome = "Kevin";
         int idade = 23;
