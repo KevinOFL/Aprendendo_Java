@@ -36,7 +36,7 @@ public class ExerciciosDia01 {
 
         // Exercicio 4 - Temperatura
         double celsius = 25.0;
-        double FATOR = 9.0 / 5.0;
+        final double FATOR = 9.0 / 5.0;
         double fahrenheit = (celsius * FATOR + 32);
         IO.println("Fahrenheit: " + fahrenheit);
 
