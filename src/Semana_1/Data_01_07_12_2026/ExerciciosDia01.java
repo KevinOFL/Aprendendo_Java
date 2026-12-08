@@ -41,8 +41,8 @@ public class ExerciciosDia01 {
         IO.println("Fahrenheit: " + fahrenheit);
 
         // Exercicio 5 - Erro de próposito
-        int numero = 3.5;
-        IO.println("Numero: " + numero);
+        //int numero = 3.5;
+        //IO.println("Numero: " + numero);
 
         // O erro dis que não é possivel converter um valor do tipo double para o tipo int (inteiro).
 
@@ -52,8 +52,8 @@ public class ExerciciosDia01 {
         IO.println(Integer.MAX_VALUE);
         IO.println(Long.MAX_VALUE);
 
-        byte num = 200;
-        IO.println(num);
+        //byte num = 200;
+        //IO.println(num);
 
         // O erro que aparece fala que não é possivel converter um valor int para byte.
 
