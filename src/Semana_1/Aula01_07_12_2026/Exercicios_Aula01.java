@@ -1,6 +1,6 @@
 package Semana_1.Data_01_07_12_2026;
 
-public class ExerciciosDia01 {
+public class Exercicios_Aula01 {
     static void main() {
         // Exercicio 1 - Perfil
         String nome = "Kevin";
