@@ -5,9 +5,9 @@ public class Exercicio_02_Aula02 {
         String mensagem = "Olá, mundo!";
         int x = 1;
         if (x == 1) {
-            String mensagem = "O valor de x é 1";
+            mensagem = "O valor de x é 1";
         }
-        // IO.println(mensagem);
+        IO.println(mensagem);
 
         // O erro que gera e que não é possível acessar a variável mensagem fora do bloco if, pois ela foi declarada dentro do bloco if e, portanto, seu escopo é limitado a esse bloco.
 
