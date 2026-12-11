@@ -6,7 +6,7 @@ public class Exercicio_02_Aula03 {
         double nota2 = 8.0;
         double nota3 = 6.5;
         double media = (nota1 + nota2 + nota3) / 3;
-        System.out.println("Média: " + media);
+        System.out.printf("Média: %.2f%n", media);
 
     }
 }

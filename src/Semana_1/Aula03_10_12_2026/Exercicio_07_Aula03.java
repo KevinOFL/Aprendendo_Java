@@ -7,7 +7,7 @@ public class Exercicio_07_Aula03 {
         System.out.print("Digite um número inteiro: ");
         int numero = teclado.nextInt();
 
-        System.out.println(numero % 2 == 0 ? "Par" : "Impar");
+        System.out.println(numero % 2 == 0 ? "Par : " + numero % 2 : "Impar : " + numero % 2);
 
         teclado.close();
     }

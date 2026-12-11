@@ -5,9 +5,9 @@ public class Exercicio_06_Aula03 {
     public static void main(String[] args) {
         var teclado = new Scanner(System.in);
         System.out.print("Digite sua nota: ");
-        int nota = teclado.nextInt();
+        double nota = teclado.nextDouble();
 
-        System.out.println(nota >= 6 ? "Aprovado" : "Reprovado");
+        System.out.println(nota >= 6.0 ? "Aprovado" : "Reprovado");
 
         teclado.close();
     }
